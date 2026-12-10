@@ -1,0 +1,17 @@
+[project]
+name = "diablo-iv-tool"
+version = "0.3.0"
+description = "Sample preset printer for Diablo IV"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+diablo-iv-tool = "diablo_iv_tool.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# ptp5-9f13
