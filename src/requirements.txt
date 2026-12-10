@@ -1,0 +1,3 @@
+# runtime pins for diablo-iv-tool (nxby-7ae427)
+tomli; python_version < '3.11'
+# 493s-9c14
