@@ -1,0 +1,6 @@
+# nxby-7ae427
+*.log
+bin/
+luac.out
+*.luac
+# mpkw-b6a9
